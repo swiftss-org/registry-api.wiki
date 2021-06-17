@@ -1,5 +1,7 @@
-# Users
-You can create users manually through the admin page. Only admin users will be able to invoke the API endpoints and consequently access the UI.
+# Users/Medical Personnel
+You can create users manually through the admin page. In order to be able to invoke the API(and also to access the UI), you need to:
+- Create an admin `User` through the Admin page.
+- Create a `Medical Personnel` entry for this User through the Admin page.
 
 # Hospitals
 
