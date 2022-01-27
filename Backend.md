@@ -15,7 +15,7 @@ After the patient is created, you can use the GET `/patients` and GET `/patients
 * a `hospitals` field which is a list of the hospitals that this user is registered to.
 * an `episodes` field which is a list of this patient's registered episodes.
 
-# PatientHospitalMapping
+# Patient Hospital Mapping
 
 We use this entity in order to register a patient into different hospitals while persisting his specific `patient_hospital_id` for every different hospital. This mapping can be created in two ways:
 1. On Patient creation, where the `hospital_id` and the `patient_hospital_id` fields are required by the POST `/patients/` endpoint. The endpoint uses them to automatically create a `PatientHospitalMapping` entry.
